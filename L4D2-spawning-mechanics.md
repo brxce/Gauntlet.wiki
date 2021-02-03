@@ -10,5 +10,5 @@ native void L4D_FindRandomSpot(int NavArea, float vecPos[3]);
 native bool L4D2_IsReachable(int client, const float vecPos[3]);
   *  // Spawns a Special Infected
 native int L4D2_SpawnSpecial(int zombieClass, const float vecPos[3], const float vecAng[3]); 
-    * when this is called on invalid locations (no navmesh, sky), this function will eventually brick, and the spawned SI will not be seen, although at times heard
+      * when this is called on invalid locations (no navmesh, sky), this function will eventually brick, and the spawned SI will not be seen, although at times heard
 
